@@ -34,4 +34,4 @@ function drawBoxesSingleConsole(width = 13) {
   return completePattern; // Bonus: también devuelve el string
 }
 
-drawBoxesSingleConsole(2);
+drawBoxesSingleConsole(3);
