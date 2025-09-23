@@ -1,4 +1,2 @@
-fixGiftList(
-  ["bear", "bear", "car"],
-  ["bear", "car", "puzzle", "bear", "car", "car"]
-);
+
+// console.log("No deberia salir el mensaje");
